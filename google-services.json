@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "639777663190",
+    "project_id": "quizwordproject",
+    "storage_bucket": "quizwordproject.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:639777663190:android:13e5565e62582a11e20177",
+        "android_client_info": {
+          "package_name": "com.example"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7Aa2TO7aUwjirI5oPwnhdGo4YN1RaknQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:639777663190:android:8a2c85fae96eb3dee20177",
+        "android_client_info": {
+          "package_name": "com.example.project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7Aa2TO7aUwjirI5oPwnhdGo4YN1RaknQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
